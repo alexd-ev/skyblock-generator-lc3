@@ -16,7 +16,7 @@ sudo ldconfig
 ```
 Then install the [LC-3](https://github.com/rozukke/lc3-vm-mcpp) VM.
 
-### Linux/WSL/macOS
+### macOS/Linux/WSL
 Download the released `skyblock-generator.obj` executable found here: https://github.com/alexd-ev/skyblock-generator-lc3/releases/latest. Run the program in a terminal:
 ```bash
 lc3 skyblock-generator.obj
@@ -27,6 +27,8 @@ To build and run the code, [Laser](https://github.com/rozukke/laser-mcpp) for as
 ## Project Structure
 ```
 skyblock-generator-lc3/
+├── .vscode/
+│   └── settings.json                       - IDE settings
 ├── bin/                                    - Generated binary object file directory
 ├── src/
 │   └── main.asm                            - LC-3 Assembly source file program entrypoint
